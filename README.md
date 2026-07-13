@@ -1,17 +1,19 @@
 # mcrtanimate — 3D animation for MoCap Toolbox
 
-Software for real-time streaming and 3D animation of motion capture data from the MoCap Toolbox for Matlab, synchronised with audio.
+Software for real-time streaming and 3D animation of motion capture data from the MoCap Toolbox for MATLAB, synchronised with audio.
+
+<img width="415" height="290" alt="mcrtanimate" src="https://github.com/user-attachments/assets/f27263ff-ed79-485f-8ccb-dc9bd4a4f07e" />
 
 ## About
 
-This software enables realtime streaming of mocap data from the MoCap Toolbox for Matlab, synchronised with audio.
+This software enables real-time streaming of mocap data from the MoCap Toolbox for Matlab, synchronised with audio.
 
 ### Instructions
 
-1. Get the [MoCap Toolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox/) for Matlab.
+1. Get the [MoCap Toolbox](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mocaptoolbox/) for MATLAB.
 2. Start the included application `mcrtanimate`, or use Max5 to open the source file `mcrtanimate.maxpat`.
-3. In Matlab, `cd` into the correct directory.
-4. `load('OldBlackMagic.mat')` — this Matlab workspace contains six mocap recordings.
+3. In MATLAB, `cd` into the correct directory.
+4. `load('OldBlackMagic.mat')` — this MATLAB workspace contains six mocap recordings.
 5. `mcrtanimate(OBM1,animpar)`
 6. In the Max GUI, press "play".
 
@@ -19,7 +21,7 @@ This software enables realtime streaming of mocap data from the MoCap Toolbox fo
 
 - Realtime display of mocap data structs from the MoCap Toolbox
 - Syncing mocap data to audio recording
-- Playing at slower or faster tempo
+- Playing at a slower or faster tempo
 - Scrubbing back and forth in the mocap recording
 - Looping parts of the mocap recording
 
@@ -32,7 +34,7 @@ A video demonstration is included in this repository (`video/mcrtanimate.mov`).
 
 ## Download
 
-See the [Releases](../../releases) page for the full file set, including examples (Mac).
+See the [Releases](../../releases) page for the full set of files, including examples (Mac).
 
 ## Requirements
 
